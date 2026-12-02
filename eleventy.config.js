@@ -38,6 +38,8 @@ export default function(eleventyConfig) {
   eleventyConfig.ignores.add("assets/main.scss");
   eleventyConfig.ignores.add("vendor");
 
+  eleventyConfig.addWatchTarget("home/stories/");
+
   return {
     dir: {
       input: ".",

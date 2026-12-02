@@ -4,14 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ page.cname }}</title>
-    <link rel="stylesheet" href="/assets/stories/trifecta-terra.css">
+    <title>{{ cname | safe }}</title>
+    <link rel="stylesheet" href="../../../../assets/stories/soiled_circuitry.css">
     <style>
         em, i, strong, b { quotes: '"' '"' "'" "'"; }
     </style>
 </head>
 
-<body class="{{ page.theme }}">
+<body class="{{ theme | safe }}">
     <div class="wiki-window">
         <header class="wiki-header">
             <h1 class="wiki-title">TerraWiki</h1>
@@ -21,89 +21,89 @@
             <!-- Infobox Column -->
             <aside class="wiki-infobox-column">
                 <div class="infobox">
-                    <div class="infobox-title">{{ page.cname }}</div>
+                    <div class="infobox-title">{{ cname | safe }}</div>
 
-                    {{ page.image-tabs }}
+                    {{ image-tabs | safe }}
 
                     <div class="image-container">
-                        <img src="{{ page.image }}" alt="Character" class="infobox-image">
+                        <img src="{{ image | safe }}" alt="Character" class="infobox-image">
                     </div>
 
                     <div class="infobox-quote">
-                        “{{ page.quote }}”
+                        “{{ quote | safe }}”
                     </div>
 
                     <div class="infobox-section">
                         <div class="infobox-row">
                             <div class="infobox-label">Aliases</div>
                             <div class="infobox-value">
-                                {{ page.aliases }}
+                                {{ aliases | safe }}
                             </div>
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Other nicknames</div>
                             <div class="infobox-value">
-                                {{ page.nicknames }}
+                                {{ nicknames | safe }}
                             </div>
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Age</div>
-                            <div class="infobox-value">{{ page.age }}</div>
+                            <div class="infobox-value">{{ age | safe }}</div>
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Birthday</div>
                             <div class="infobox-value">
-                                {{ page.bday }}<br>
+                                {{ bday | safe }}<br>
                             </div>
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Gender</div>
                             <div class="infobox-value">
-                                {{ page.gender }}
+                                {{ gender | safe }}
                             </div>
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Orientation</div>
-                            {{ page.orientation }}
+                            {{ orientation | safe }}
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Pronouns</div>
-                            <div class="infobox-value">{{ page.pronouns }}</div>
+                            <div class="infobox-value">{{ pronouns | safe }}</div>
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Faction</div>
-                            <div class="infobox-value">{{ page.faction }}</div>
+                            <div class="infobox-value">{{ faction | safe }}</div>
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Species</div>
-                            <div class="infobox-value">{{ page.species }}</div>
+                            <div class="infobox-value">{{ species | safe }}</div>
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Occupation</div>
-                            <div class="infobox-value">{{ page.occupation }}</div>
+                            <div class="infobox-value">{{ occupation | safe }}</div>
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Hobbies</div>
                             <div class="infobox-value">
-                                {{ page.hobbies }}
+                                {{ hobbies | safe }}
                             </div>
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Likes</div>
                             <div class="infobox-value">
-                                {{ page.likes }}
+                                {{ likes | safe }}
                             </div>
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Dislikes</div>
                             <div class="infobox-value">
-                                {{ page.dislikes }}
+                                {{ dislikes | safe }}
                             </div>
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Voice</div>
                             <div class="infobox-value">
-                                {{ page.voice }}
+                                {{ voice | safe }}
                             </div>
                         </div>
                     </div>
@@ -111,18 +111,18 @@
                     <div class="infobox-section">
                         <div class="infobox-row">
                             <div class="infobox-label">Status</div>
-                            <div class="infobox-value">{{ page.status }}</div>
+                            <div class="infobox-value">{{ status | safe }}</div>
                         </div>
                         <div class="infobox-row">
                             <div class="infobox-label">Origin</div>
-                            <div class="infobox-value">{{ page.origin }}</div>
+                            <div class="infobox-value">{{ origin | safe }}</div>
                         </div>
                     </div>
                 </div>
             </aside>
             <!-- Main Article Content -->
             <main class="wiki-article">
-                <h1>{{ page.full-name }}</h1>
+                <h1>{{ full-name | safe }}</h1>
                 <hr>
                 {{ content | safe }}
             </main>

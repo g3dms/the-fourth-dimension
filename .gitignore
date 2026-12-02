@@ -4,6 +4,5 @@ _site
 .jekyll-metadata
 vendor
 _config.yml
-home/stories
 node_modules/
 home/shrines/rickandmorty/

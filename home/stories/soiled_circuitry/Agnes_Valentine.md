@@ -14,7 +14,7 @@ bday: |
     November 7, 2024
 gender: <div class="infobox-value" id="quote">"I'm a woman."</div>
 orientation: <div class="infobox-value" id="quote"> "Does it matter?"</div>
-pronouns: She / her
+pronouns: she / her
 faction: Fleshbound
 species: Human
 occupation: Placeholder

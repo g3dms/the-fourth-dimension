@@ -18,7 +18,7 @@ bday: |
     November 7, 2024
 gender: <div class="infobox-value" id="quote">"I don't care."</div>
 orientation: <div class="infobox-value" id="quote"> "It's... complicated."</div>
-pronouns: He / they
+pronouns: he / him
 faction: Fleshbound
 species: Human
 occupation: The royal architect (former)<br>
